@@ -1,0 +1,19 @@
+services:
+  api:
+    build:
+      context: .
+    container_name: ai-coding-assistant-demo
+    environment:
+      DATABASE_URL: sqlite:////app/data/app.db
+      EXAMPLES_DIR: /app/examples
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-5.5}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./examples:/app/examples
+      - app_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  app_data:

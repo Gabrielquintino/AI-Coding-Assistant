@@ -1,0 +1,2 @@
+The sample project reads tasks.txt and generates a repository summary for demos.
+

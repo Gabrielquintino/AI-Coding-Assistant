@@ -1,0 +1,4 @@
+[ ] Add onboarding guide
+[ ] Document deploy flow
+[x] Review pull request template
+
