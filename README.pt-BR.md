@@ -150,11 +150,15 @@ Executar container:
 docker run --rm -p 8000:8000 ai-coding-assistant-demo
 ```
 
-## Screenshots / GIFs
+## Screenshots
 
-- Screenshot da indexacao: _adicionar imagem aqui_
-- Screenshot da pergunta/resposta: _adicionar imagem aqui_
-- GIF do fluxo completo: _adicionar GIF aqui_
+### Indexacao do projeto de exemplo
+
+![Indexacao do projeto de exemplo](docs/screenshots/indexing.png)
+
+### Pergunta e visualizacao da resposta
+
+![Pergunta e visualizacao da resposta](docs/screenshots/ask-response.png)
 
 ## Deploy
 
@@ -194,4 +198,3 @@ Os testes cobrem:
 - Gabriel Quintino
 - LinkedIn: [adicionar LinkedIn](https://www.linkedin.com/in/seu-linkedin)
 - Email: [adicionar email](mailto:seu-email@example.com)
-

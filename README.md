@@ -150,11 +150,15 @@ Run the container directly:
 docker run --rm -p 8000:8000 ai-coding-assistant-demo
 ```
 
-## Screenshots / GIFs
+## Screenshots
 
-- Indexing screenshot: _add image here_
-- Ask/answer screenshot: _add image here_
-- Full flow GIF: _add GIF here_
+### Indexing the sample project
+
+![Indexing the sample project](docs/screenshots/indexing.png)
+
+### Asking a question and viewing the response
+
+![Asking a question and viewing the response](docs/screenshots/ask-response.png)
 
 ## Deploy
 
